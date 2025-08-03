@@ -1,0 +1,143 @@
+
+.doctor-profile-card {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 24px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.doctor-header-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.doctor-image-container {
+  text-align: center;
+}
+.doctor-image-container p{
+    font-weight: 600;
+}
+.doctor-image {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #4caf50;
+}
+
+.doctor-details h1 {
+  margin: 0;
+  font-size: 24px;
+  color: #333;
+  font-weight: bold;
+}
+
+.doctor-details p {
+  margin: 1px 0;
+  font-size: 16px;
+  color: #666;
+}
+
+.doctor-bio {
+  margin: 5px 0;
+  font-style: italic;
+  color: #444;
+  line-height: 1.5;
+}
+
+.doctor-consultation,
+.doctor-info,
+.doctor-availability {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.doctor-consultation p,
+.doctor-info p,
+.doctor-availability p {  
+  font-size: 16px;
+}
+.book-appointment-container{
+    width: 100%;
+
+    text-align: center;
+}
+
+.book-appointment-button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  text-align: center;
+}
+
+.book-appointment-button:hover {
+  background-color: #388e3c;
+}
+
+/* Medium screens (tablet) */
+@media (min-width: 768px) {
+  .doctor-header-card {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+
+  .doctor-image-container {
+    text-align: left;
+  }
+
+  .doctor-details {
+    flex: 1;
+    padding-left: 24px;
+  }
+
+  .doctor-details h1 {
+    font-size: 28px;
+  }
+
+  .doctor-bio {
+    font-size: 17px;
+  }
+}
+
+/* Large screens (desktop) */
+@media (min-width: 1200px) {
+  .doctor-card {
+    padding: 32px;
+  }
+
+  .doctor-image {
+    width: 180px;
+    height: 180px;
+  }
+
+  .doctor-details h1 {
+    font-size: 32px;
+  }
+
+  .doctor-details p,
+  .doctor-consultation p,
+  .doctor-info p,
+  .doctor-availability p {
+    font-size: 18px;
+  }
+
+  .book-appointment-button {
+    font-size: 18px;
+    padding: 12px 28px;
+  }
+}
